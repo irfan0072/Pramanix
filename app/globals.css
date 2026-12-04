@@ -1,26 +1,152 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Inter", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-heading: "Inter", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-info: var(--info);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --background: #FFFFFF;
+  --foreground: #0B2B26;
+  --card: #FFFFFF;
+  --card-foreground: #0B2B26;
+  --popover: #FFFFFF;
+  --popover-foreground: #0B2B26;
+  --primary: #006A4E;            /* flag green */
+  --primary-foreground: #FFFFFF;
+  --secondary: #E7F4EF;          /* mint wash */
+  --secondary-foreground: #0B2B26;
+  --muted: #E7F4EF;
+  --muted-foreground: #4B6468;
+  --accent: #E7F4EF;
+  --accent-foreground: #0B2B26;
+  --destructive: #F42A41;        /* flag red, Block state only */
+  --border: #D3E3DE;
+  --input: #D3E3DE;
+  --ring: #0E7C86;               /* medical teal focus ring */
+  --info: #0E7C86;
+  --warning: #B26A00;
+  --success: #1C7C4C;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #0E1F1C;
+  --foreground: #E8F3EF;
+  --card: #12292E;
+  --card-foreground: #E8F3EF;
+  --popover: #12292E;
+  --popover-foreground: #E8F3EF;
+  --primary: #3DBE95;
+  --primary-foreground: #08201F;
+  --secondary: #15332D;
+  --secondary-foreground: #E8F3EF;
+  --muted: #15332D;
+  --muted-foreground: #9DBDB9;
+  --accent: #15332D;
+  --accent-foreground: #E8F3EF;
+  --destructive: #FF6B7C;
+  --border: #24433D;
+  --input: #24433D;
+  --ring: #5CC6CF;
+  --info: #5CC6CF;
+  --warning: #F2B84B;
+  --success: #66D19A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans text-lg antialiased;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 6vw, 4.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes hero-enter {
+  from {
+    transform: translateY(6px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-enter {
+  animation: hero-enter 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-enter {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

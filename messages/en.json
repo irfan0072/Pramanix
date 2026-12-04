@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "title": "Pramanix — Answers that show their proof",
+    "description": "A proof-first clinical assistant for Bangladeshi doctors. Ask in Bangla, English, or Banglish with cited sources, medicine safety checks, and consent-based patient records.",
+    "ogTitle": "Pramanix — Answers that show their proof",
+    "ogDescription": "Proof-first clinical assistant for Bangladeshi doctors."
+  },
+  "brand": {
+    "name": "Pramanix",
+    "banglaNote": "প্রমাণ = proof",
+    "tagline": "Answers that show their proof."
+  },
+  "header": {
+    "nav": {
+      "why": "Why",
+      "howItWorks": "How it works",
+      "features": "Features",
+      "safety": "Safety",
+      "roles": "Roles",
+      "faq": "FAQ"
+    },
+    "tryPrototype": "Try the prototype",
+    "openMenu": "Open menu",
+    "menuTitle": "Navigation",
+    "themeToggle": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "langLabel": "Language"
+  },
+  "hero": {
+    "badge": "Aethermind 2026",
+    "headline": "Answers that show their proof.",
+    "subtext": "Ask in Bangla, English or Banglish. Pramanix cites a trusted source for every claim, checks the medicine and keeps the doctor in charge.",
+    "primaryCta": "Try the prototype",
+    "secondaryCta": "See how it works",
+    "mock": {
+      "sampleTag": "Sample data",
+      "headerTitle": "Pramanix Clinical Chat",
+      "userPrompt": "First-line option for type 2 diabetes with CKD stage 3?",
+      "assistantLead": "Per clinical reference guidance, metformin (with renal dosing if eGFR ≥ 30 mL/min/1.73m²) and an SGLT2 inhibitor are considered",
+      "citationChip": "[1]",
+      "assistantNote": "Final clinical assessment remains with the doctor.",
+      "sourceTitle": "Sample Clinical Reference [1]",
+      "sourceDoc": "Diabetes & CKD Management Reference (Sample entry)",
+      "sourceSnippet": "For eGFR 30–45, review metformin dose limits and consider an evidence-backed SGLT2 inhibitor for renal protection.",
+      "sourceHint": "Hover [1] to preview the cited source"
+    }
+  },
+  "problem": {
+    "eyebrow": "Why it matters",
+    "title": "High patient load meets unverified answers",
+    "subtitle": "Doctors need fast, verifiable references at the point of care.",
+    "facts": [
+      {
+        "stat": "~141,700 registered",
+        "label": "About 141,700 registered MBBS doctors and 116,194 available for service",
+        "detail": "Limited doctor availability relative to national demand."
+      },
+      {
+        "stat": "100–150 outpatients/day",
+        "label": "Upazila doctors may see 100 to 150 outpatients a day",
+        "detail": "Time per consultation leaves seconds to check references."
+      },
+      {
+        "stat": "No proof shown",
+        "label": "General chatbots answer without showing proof",
+        "detail": "Unverifiable answers are unsafe in clinical practice."
+      }
+    ],
+    "source": "Source: Asia News Network, 2025"
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "Four clear steps from question to decision",
+    "subtitle": "Built for transparency and physician control at every step.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Understand",
+        "description": "Parses clinical questions and patient context in Bangla, English, or Banglish."
+      },
+      {
+        "number": "02",
+        "title": "Retrieve and cite",
+        "description": "Pulls from a closed verified medical library and attaches a [1] citation to every claim."
+      },
+      {
+        "number": "03",
+        "title": "Check safety",
+        "description": "Screens allergies, interactions, and precautions to display OK, Check, or Block."
+      },
+      {
+        "number": "04",
+        "title": "Doctor decides",
+        "description": "Pramanix surfaces proof and safety flags—the doctor always makes the final call."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Designed for Bangladeshi clinical workflows",
+    "subtitle": "Cited evidence, medicine safety checks, and consent-first records in one place.",
+    "items": [
+      {
+        "title": "Cited answers",
+        "description": "Every clinical claim links to a numbered citation and source excerpt."
+      },
+      {
+        "title": "Safe medicine checks",
+        "description": "Screens against patient allergies and conditions with clear OK, Check, or Block states."
+      },
+      {
+        "title": "One patient record with OTP and consent",
+        "description": "Access visit history only after patient OTP verification and explicit consent."
+      },
+      {
+        "title": "Voice and chat in Bangla, English and Banglish",
+        "description": "Ask naturally in the language or mix you use at the clinic."
+      },
+      {
+        "title": "Closed verified library",
+        "description": "Grounded strictly in curated medical references—never open-web guesswork."
+      },
+      {
+        "title": "Six roles with admin control",
+        "description": "Role-based permissions for doctors, students, researchers, and clinic administrators."
+      }
+    ]
+  },
+  "preview": {
+    "eyebrow": "Interactive preview",
+    "title": "Try the prototype flow with sample data",
+    "subtitle": "Explore cited answers, abstention on unsupported questions, medicine safety, and OTP consent.",
+    "tabs": {
+      "ask": "Ask and cite",
+      "safety": "Medicine safety",
+      "patient": "Patient record"
+    },
+    "askTab": {
+      "samplePromptLabel": "Choose a sample prompt or type your own",
+      "citedPreset": "Cited answer (Metformin & eGFR)",
+      "abstainPreset": "Unsupported question (Abstention)",
+      "placeholder": "Ask in Bangla, English, or Banglish...",
+      "submit": "Run sample",
+      "citedQuestion": "What is the metformin dosing limit at eGFR 35?",
+      "citedAnswer": "Between eGFR 30 and 44 mL/min/1.73m², initiating metformin is not recommended; if already prescribed, reduce to a maximum of 1000 mg/day and monitor renal function closely",
+      "citedBadge": "[1] Sample guideline",
+      "abstainQuestion": "Can an unproven herbal mix replace insulin?",
+      "abstainTitle": "No verified proof found — abstained",
+      "abstainBody": "Our closed verified library has no supporting evidence for this claim. Pramanix abstains instead of guessing.",
+      "sheetTitle": "Source Document [1] (Sample)",
+      "sheetSubtitle": "Metformin Dosing in Renal Impairment",
+      "sheetBody": "eGFR 30–45 mL/min/1.73m²: Assess benefits and risks, reduce total daily dose by 50% (max 1000 mg/day), and check eGFR every 3–6 months. Contraindicated if eGFR < 30.",
+      "sheetNote": "Note: Sample citation used for prototype demonstration."
+    },
+    "safetyTab": {
+      "medicineLabel": "Select medicine (sample)",
+      "conditionLabel": "Patient condition / allergy (sample)",
+      "medicines": {
+        "amoxicillin": "Amoxicillin",
+        "metformin": "Metformin",
+        "paracetamol": "Paracetamol"
+      },
+      "conditions": {
+        "penicillinAllergy": "Penicillin allergy",
+        "egfr35": "eGFR 35 (CKD Stage 3b)",
+        "noKnown": "No known allergies"
+      },
+      "states": {
+        "ok": "OK",
+        "check": "Check",
+        "block": "Block"
+      },
+      "results": {
+        "block": {
+          "title": "Block — Penicillin allergy risk",
+          "desc": "Patient has a documented penicillin allergy. Amoxicillin is blocked; consider a non-beta-lactam alternative."
+        },
+        "check": {
+          "title": "Check — Renal dose adjustment needed",
+          "desc": "At eGFR 35, dose adjustment and closer renal monitoring are required."
+        },
+        "ok": {
+          "title": "OK — No conflict detected in sample record",
+          "desc": "No allergy or condition conflict found in this sample check. Follow standard prescribing guidance."
+        }
+      }
+    },
+    "patientTab": {
+      "otpLabel": "Patient OTP verification (demo code: 123456)",
+      "verifyBtn": "Verify",
+      "verifiedBadge": "OTP verified (demo)",
+      "consentLabel": "Consent to view patient record",
+      "consentDesc": "Toggle consent to view the sample visit history.",
+      "consentGrantedToast": "Consent granted",
+      "consentRevokedToast": "Consent revoked",
+      "otpInvalidToast": "Use demo code 123456",
+      "tableTitle": "Sample visit history",
+      "tableHeaders": {
+        "date": "Visit",
+        "complaint": "Focus",
+        "note": "Sample note"
+      },
+      "visits": [
+        {
+          "date": "Sample Visit 1",
+          "complaint": "Hypertension follow-up",
+          "note": "BP 130/80 mmHg; continue current regimen"
+        },
+        {
+          "date": "Sample Visit 2",
+          "complaint": "Penicillin allergy recorded",
+          "note": "Allergy flag saved for medicine safety checks"
+        }
+      ],
+      "lockedHint": "Verify OTP (123456) and enable consent to view sample visits."
+    }
+  },
+  "safety": {
+    "eyebrow": "Safety and privacy",
+    "title": "Built around patient privacy and clinical accountability",
+    "subtitle": "Clear boundaries for data residency, de-identification, and regulatory approval.",
+    "alertTitle": "The doctor always decides",
+    "alertDesc": "Pramanix is a proof-first clinical reference and safety assistant. It supports doctors and never replaces their judgment.",
+    "deidentifiedTerm": "de-identified",
+    "deidentifiedTooltip": "Names, phone numbers, and personal identifiers are stripped before any AI call.",
+    "points": [
+      {
+        "title": "Patient data stays in Bangladesh",
+        "description": "Core patient records remain hosted within Bangladesh and are only accessed with explicit consent."
+      },
+      {
+        "title": "Names and phone numbers removed before any AI call",
+        "description": "Records are de-identified prior to any AI processing so personal identities are never exposed."
+      },
+      {
+        "title": "Treatment guidance launches only after DGDA clearance",
+        "description": "Clinical treatment guidance features will only go live following required DGDA regulatory clearance."
+      }
+    ]
+  },
+  "roles": {
+    "eyebrow": "Who it is for",
+    "title": "One platform across four clinical roles",
+    "subtitle": "Tailored workflows with strict role-based access.",
+    "items": {
+      "doctors": {
+        "tab": "Doctors",
+        "title": "Practicing doctors",
+        "line": "Fast cited answers, medicine safety checks, and consent-based patient records."
+      },
+      "students": {
+        "tab": "Students",
+        "title": "Medical students and interns",
+        "line": "Learn directly from verified medical sources attached to every clinical answer."
+      },
+      "researchers": {
+        "tab": "Researchers",
+        "title": "Clinical researchers",
+        "line": "Explore cited literature summaries and structured de-identified insights."
+      },
+      "clinics": {
+        "tab": "Clinics & institutions",
+        "title": "Clinics and healthcare institutions",
+        "line": "Manage six user roles with auditability and full administrative control."
+      }
+    }
+  },
+  "roadmap": {
+    "eyebrow": "Roadmap",
+    "title": "Staged rollout with safety gates",
+    "subtitle": "Progressing carefully from foundations to regulatory clearance.",
+    "stages": [
+      {
+        "step": "Stage 1",
+        "status": "In progress",
+        "title": "Foundations",
+        "description": "Bangla-English support, closed verified library, and safety architecture."
+      },
+      {
+        "step": "Stage 2",
+        "status": "Next",
+        "title": "Closed pilot",
+        "description": "Controlled testing and feedback with participating Bangladeshi doctors."
+      },
+      {
+        "step": "Stage 3",
+        "status": "Planned",
+        "title": "Launch of reference and records",
+        "description": "General release of cited reference lookup and OTP-consent patient records."
+      },
+      {
+        "step": "Stage 4",
+        "status": "Regulatory",
+        "title": "Treatment guidance after clearance",
+        "description": "Activation of treatment guidance strictly after DGDA clearance."
+      },
+      {
+        "step": "Stage 5",
+        "status": "Future",
+        "title": "Scale",
+        "description": "Expansion across clinics, medical colleges, and health institutions."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Common questions",
+    "subtitle": "Clear answers on clinical responsibility, data, and compliance.",
+    "items": [
+      {
+        "q": "Is this a replacement for doctors?",
+        "a": "No. Pramanix supports doctors with cited references and safety checks; it does not replace their clinical judgment."
+      },
+      {
+        "q": "Where does the data live?",
+        "a": "Patient data stays in Bangladesh. Names and phone numbers are removed before any AI call."
+      },
+      {
+        "q": "What happens when there is no proof?",
+        "a": "Pramanix abstains and clearly states that no verified source supports an answer rather than guessing."
+      },
+      {
+        "q": "Which languages work?",
+        "a": "Bangla, English, and Banglish are all supported for both questions and answers."
+      },
+      {
+        "q": "Is it approved by DGDA?",
+        "a": "This is currently a prototype with sample data. Treatment guidance launches only after DGDA clearance."
+      }
+    ]
+  },
+  "cta": {
+    "title": "See Pramanix in action",
+    "subtitle": "Explore the prototype with sample clinical questions, safety checks, and consent flows.",
+    "button": "Try the prototype"
+  },
+  "footer": {
+    "note": "Aethermind National Innovation Challenge 2026",
+    "github": "GitHub repository",
+    "disclaimer": "Prototype with sample data. Supports doctors, does not replace their judgment.",
+    "disclaimerBn": "Prototype with sample data. Supports doctors, does not replace their judgment.",
+    "disclaimerBtn": "Prototype notice",
+    "disclaimerDialogTitle": "Prototype and Sample Data Notice",
+    "disclaimerDialogBody": "All clinical prompts, medicine safety checks, and patient visit records shown on this landing page and prototype are sample data for demonstration only. No real patient data is used."
+  }
+}
